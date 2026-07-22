@@ -4,7 +4,7 @@
   "Description": "Xiaomi MiMo translation plugin for STranslate",
   "Author": "xiangyuw1",
   "Version": "1.0.0",
-  "Website": "https://github.com/xiangyuw1/STranslate",
+  "Website": "https://github.com/xiangyuw1/STranslate.Plugin.Translate.XiaomiMiMo",
   "ExecuteFileName": "STranslate.Plugin.Translate.XiaomiMiMo.dll",
   "IconPath": "icon.png"
 }
