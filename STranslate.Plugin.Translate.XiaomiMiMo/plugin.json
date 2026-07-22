@@ -1,0 +1,10 @@
+{
+  "PluginID": "a1b2c3d4e5f6789012345678abcdef01",
+  "Name": "Xiaomi MiMo",
+  "Description": "Xiaomi MiMo translation plugin for STranslate",
+  "Author": "xiangyuw1",
+  "Version": "1.0.0",
+  "Website": "https://github.com/xiangyuw1/STranslate",
+  "ExecuteFileName": "STranslate.Plugin.Translate.XiaomiMiMo.dll",
+  "IconPath": "icon.png"
+}
